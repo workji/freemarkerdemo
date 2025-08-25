@@ -9,6 +9,6 @@ public class Page {
     @GetMapping("/home")
     public String home(Model model) {
         model.addAttribute("rightTemplate", "/pages/home.ftl");
-        return "common/base";
+        return "pages/home";
     }
 }

@@ -1,3 +1,6 @@
+<#import "/common/base.ftl" as l>
+
+<@l.layout title="ホーム">
 <div class="p-4">
     <!-- 検索フォーム -->
     <div class="card p-4 mb-4">
@@ -99,3 +102,4 @@
         </nav>
     </div>
 </div>
+</@l.layout>
