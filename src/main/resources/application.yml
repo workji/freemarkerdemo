@@ -1,0 +1,30 @@
+server:
+  port: 8080
+  error:
+    include-stacktrace: always
+
+spring:
+  freemarker:
+    template-loader-path: classpath:/templates/
+    suffix: .ftl
+    cache: false
+    charset: UTF-8
+    content-type: text/html
+    request-context-attribute: request
+    expose-request-attributes: true
+    expose-session-attributes: true
+    expose-spring-macro-helpers: true
+
+  devtools:
+    restart:
+      enabled: true
+
+web:
+  resources:
+    static-locations: classpath:/static/
+    cache:
+      period: 0
+
+logging:
+  level:
+    org.example: debug
